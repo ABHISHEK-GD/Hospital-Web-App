@@ -94,5 +94,4 @@ The main objective of this project is to simplify patient record management in h
 
 **Abhishek G D**
 
-- GitHub: https://github.com/ABHISHEK-GD
-- LinkedIn: https://www.linkedin.com/in/abhishek-g-d-72917135b
+GitHub: [ABHISHEK-GD](https://github.com/ABHISHEK-GD)
